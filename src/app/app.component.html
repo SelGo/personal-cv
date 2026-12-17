@@ -1,134 +1,305 @@
-<div #containerForExport class="main-wrapper">
-  <div class="profile">
-    <div class="profile-image-wrapper">
-      <img src="IMG_20160111_162139.jpg" width="160" height="auto" alt="My Profile Image">
+<div #containerForExport class="mx-auto flex max-w-7xl flex-col gap-6 p-8 text-[#212529] print:block print:max-w-full print:p-0">
+  <!-- Profile Header -->
+  <div class="flex items-center justify-start gap-8 print:mb-4">
+    <div class="flex shrink-0">
+      <img src="IMG_20160111_162139.jpg" width="160" height="auto" alt="My Profile Image" class="rounded-[5rem]">
     </div>
-    <div class="profile-details">
-      <h1>Peter Tsampakiouris</h1>
-      <h2>Front-end Developer</h2>
-    </div>
-  </div>
-  <div class="border"></div>
-  <div class="profile-contact">
-    <div class="details-grid">
-      <div class="grid-block">
-        <div class="contact-wrapper">
-          <mat-icon aria-hidden="false" aria-label="email" fontIcon="mail"></mat-icon>
-          <span>tsampakiourispetros&#64;gmail.com</span>
-        </div>
-        <div class="contact-wrapper">
-          <mat-icon aria-hidden="false" aria-label="telephone" fontIcon="phone_android"></mat-icon> <span>+30
-            6986574770</span>
-        </div>
-        <div class="contact-wrapper">
-          <mat-icon aria-hidden="false" aria-label="location" fontIcon="location_on"></mat-icon> <span>Heraklion, Crete,
-            Greece</span>
-        </div>
-      </div>
-      <div class="grid-block">
-        <div class="contact-wrapper">
-          <img src="f92d3760fc8301b2129d40b47c6160d5.png" alt="github" width="24" height="24">
-          <span>linkedin.com/in/peter-tsampakiouris-710333112</span>
-        </div>
-        <div class="contact-wrapper">
-          <img src="84538c10e8bb2bda7dea688c38518cb3.png" alt="github" width="24" height="24">
-          <span>github.com/SelGo</span>
-        </div>
-      </div>
+    <div class="flex flex-col gap-1.5">
+      <h1 class="m-0 text-[2.25rem] font-bold leading-[1.2] tracking-[-0.01em]">Peter Tsampakiouris</h1>
+      <h2 class="m-0 text-[1.25rem] font-medium text-slate-600">Front-end Developer</h2>
     </div>
   </div>
-  <div class="border"></div>
-  <div class="details-grid">
-    <div class="grid-block education">
-      <h2><strong>EDUCATION</strong></h2>
-      <h3><strong>Informatics Engineer</strong></h3>
-      <h3>Department of Electrical and Computer Engineering (ECE) / Hellenic Mediterranean University of Crete</h3>
-      <span>09/2010 - 06/2019, Heraklion, Crete, Greece</span>
-      <ul>
-        <li> Thesis - Android application development. The special english dictionary "Quick Speak" - <a
-            href="https://apothesis.hmu.gr/items/de0449af-230e-40b7-94f0-2d919f79ee44"
-            target="_blank">https://apothesis.hmu.gr/items/de0449af-230e-40b7-94f0-2d919f79ee44</a>
-        </li>
-      </ul>
+
+  <div class="w-full border border-black print:mb-4"></div>
+
+  <!-- Contact Details -->
+  <div class="print:mb-4">
+    <div class="grid grid-cols-1 gap-x-16 gap-y-4 px-4 md:grid-cols-2 print:grid-cols-2 print:gap-x-10 print:px-0">
+      <div class="flex flex-col gap-2">
+        <div class="flex items-center gap-4">
+          <svg class="h-6 w-6 shrink-0 text-[#212529]" viewBox="0 0 24 24" fill="currentColor" aria-label="email">
+            <path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4-8 5-8-5V6l8 5 8-5v2z"/>
+          </svg>
+          <span class="text-[0.975rem] leading-normal text-[#212529]">tsampakiourispetros&#64;gmail.com</span>
+        </div>
+        <div class="flex items-center gap-4">
+          <svg class="h-6 w-6 shrink-0 text-[#212529]" viewBox="0 0 24 24" fill="currentColor" aria-label="telephone">
+            <path d="M16 1H8C6.34 1 5 2.34 5 4v16c0 1.66 1.34 3 3 3h8c1.66 0 3-1.34 3-3V4c0-1.66-1.34-3-3-3zm-2 20h-4v-1h4v1zm3.25-3H6.75V4h10.5v14z"/>
+          </svg>
+          <span class="text-[0.975rem] leading-normal text-[#212529]">+30 6986574770</span>
+        </div>
+        <div class="flex items-center gap-4">
+          <svg class="h-6 w-6 shrink-0 text-[#212529]" viewBox="0 0 24 24" fill="currentColor" aria-label="location">
+            <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/>
+          </svg>
+          <span class="text-[0.975rem] leading-normal text-[#212529]">Heraklion, Crete, Greece</span>
+        </div>
+      </div>
+      <div class="flex flex-col gap-2">
+        <div class="flex items-center gap-4">
+          <img src="f92d3760fc8301b2129d40b47c6160d5.png" alt="linkedin" width="24" height="24" class="shrink-0">
+          <span class="text-[0.975rem] leading-normal text-[#212529]">linkedin.com/in/peter-tsampakiouris-710333112</span>
+        </div>
+        <div class="flex items-center gap-4">
+          <img src="84538c10e8bb2bda7dea688c38518cb3.png" alt="github" width="24" height="24" class="shrink-0">
+          <span class="text-[0.975rem] leading-normal text-[#212529]">github.com/SelGo</span>
+        </div>
+      </div>
     </div>
-    <div class="grid-block skills">
-      <h2><strong>SKILLS</strong></h2>
-      <mat-chip-set aria-label="Developer Skills">
-        <mat-chip>Front-end Developer</mat-chip>
-        <mat-chip>HTML</mat-chip>
-        <mat-chip>CSS</mat-chip>
-        <mat-chip>JavaScript</mat-chip>
-        <mat-chip>Angular</mat-chip>
-        <mat-chip>Angular Material</mat-chip>
-        <mat-chip>PHP</mat-chip>
-        <mat-chip>Android Development</mat-chip>
-        <mat-chip>Java</mat-chip>
-      </mat-chip-set>
-    </div>
-    <div class="grid-block work-experience">
-      <h2><strong>WORK EXPERIENCE</strong></h2>
-      <h3><strong>Internship - Web Development (6 months)</strong></h3>
-      <h3><a href="https://istl.hmu.gr/" target="_blank">iSTLab</a> (interactive Software Technologies & System
-        Engineering Laboratory)</h3>
-      <span>11/2017 - 04/2018, Heraklion, Crete, Greece</span>
-      <p><i>A research unit of the Department of Electrical and Computer Engineering (ECE) of the Hellenic Mediterranean
-          University.</i></p>
-      <ul>
-        <li>Development of a responsive UI theme using Liferay CMS.</li>
-        <li>Implementation of Application Display Templates (ADT) using Liferay CMS.</li>
-        <li>Content Management using Liferay CMS - Added / Updated Information about projects, theses, lab associates
-          etc.</li>
-      </ul>
-      <br><br>
-      <h3><strong>Front-end Developer (4 Years)</strong></h3>
-      <h3>Ecoworld SA</h3>
-      <span>11/2020 - 02/2025, Heraklion, Crete, Greece</span>
-      <p><i>A company providing ferry booking, hotel and car rental services.</i></p>
-      <ul>
-        <li>Development and maintance of the company's websites using a custom PHP system that follows the MVC
-          principle. (4 years)</li>
-        <li>Development of an administration system that is used by the company's booking department for company's daily
-          stuﬀ work. Worked on sections of it.(Angular & Angular Material) (9 months) 
-          <ul>
-            <li>Payments Section. A compoment that monitors and lists all the company's booking payments (including their statuses). A component that shows all the details of a selected payment.</li>
-            <li>Reviews Section. A component that collects and show all the clients' google and facebook reviews with features of also replying or even show / hide reviews from company's websites. Data used from company's custom backend API which also used google and facebook review APIs.</li>
+  </div>
+
+  <div class="w-full border border-black print:mb-4"></div>
+
+  <!-- Main Two-Column Content -->
+  <div class="grid grid-cols-1 items-start gap-x-16 gap-y-8 px-4 md:grid-cols-2 print:grid-cols-2 print:gap-x-10 print:px-0">
+    <!-- Left Column -->
+    <div class="flex flex-col gap-10 print:block">
+      <!-- Education -->
+      <section class="print-avoid-break print:mb-6">
+        <h2 class="mb-4 border-b border-slate-200 pb-2 text-[1.35rem] font-bold tracking-[0.04em] text-[#3f51b5]">
+          EDUCATION
+        </h2>
+        <h3 class="mb-1.5 text-[1.075rem] font-bold leading-[1.45] text-slate-800">Informatics Engineer</h3>
+        <h3 class="mb-1.5 text-[1.075rem] font-medium leading-[1.45] text-slate-800">
+          Department of Electrical and Computer Engineering (ECE) / Hellenic Mediterranean University of Crete
+        </h3>
+        <span class="my-1 inline-block text-[0.9rem] leading-normal text-slate-500">
+          09/2010 - 06/2019, Heraklion, Crete, Greece
+        </span>
+        <ul class="my-2.5 list-disc pl-6">
+          <li class="print-avoid-break mb-2.5 pl-1 text-[0.975rem] leading-[1.65] text-[#212529] last:mb-0">
+            Thesis - Android application development. The special english dictionary "Quick Speak" -
+            <a href="https://apothesis.hmu.gr/items/de0449af-230e-40b7-94f0-2d919f79ee44" target="_blank" class="text-indigo-700 underline hover:text-indigo-900">
+              https://apothesis.hmu.gr/items/de0449af-230e-40b7-94f0-2d919f79ee44
+            </a>
+          </li>
+        </ul>
+      </section>
+
+      <!-- Work Experience (Left) -->
+      <section class="print:mb-6">
+        <h2 class="mb-4 border-b border-slate-200 pb-2 text-[1.35rem] font-bold tracking-[0.04em] text-[#3f51b5]">
+          WORK EXPERIENCE
+        </h2>
+
+        <div class="print-avoid-break mb-8 last:mb-0">
+          <h3 class="mb-1.5 text-[1.075rem] font-bold leading-[1.45] text-slate-800">
+            Internship - Web Development (6 months)
+          </h3>
+          <h3 class="mb-1.5 text-[1.075rem] font-medium leading-[1.45] text-slate-800">
+            <a href="https://istl.hmu.gr/" target="_blank" class="text-indigo-700 underline hover:text-indigo-900">iSTLab</a>
+            (interactive Software Technologies & System Engineering Laboratory)
+          </h3>
+          <span class="my-1 inline-block text-[0.9rem] leading-normal text-slate-500">
+            11/2017 - 04/2018, Heraklion, Crete, Greece
+          </span>
+          <p class="my-2.5 text-[0.975rem] italic leading-[1.65] text-slate-700">
+            A research unit of the Department of Electrical and Computer Engineering (ECE) of the Hellenic Mediterranean University.
+          </p>
+          <ul class="my-2.5 list-disc pl-6">
+            <li class="print-avoid-break mb-2.5 pl-1 text-[0.975rem] leading-[1.65] text-[#212529] last:mb-0">
+              Development of a responsive UI theme using Liferay CMS.
+            </li>
+            <li class="print-avoid-break mb-2.5 pl-1 text-[0.975rem] leading-[1.65] text-[#212529] last:mb-0">
+              Implementation of Application Display Templates (ADT) using Liferay CMS.
+            </li>
+            <li class="print-avoid-break mb-2.5 pl-1 text-[0.975rem] leading-[1.65] text-[#212529] last:mb-0">
+              Content Management using Liferay CMS - Added / Updated Information about projects, theses, lab associates etc.
+            </li>
           </ul>
-        </li>
-        <li>Development of a monorepo project that would migrate the older websites as angular apps that would use
-          common libraries (UI components library - using Angular Material - services fetching data from company's
-          microservices etc.) (6 months)
-          <ul>
-            <li>Migration of an old PHP website to the monorepo system. Created webpages based on designs provided by the UI designer.(Webpages as angular components - Website being an angular project)</li>
-            <li>Created a resuable component (as a library) that concerns information about the customer support of the company. This includes a main menu UI and pages having a Q&A accordion format as content. Data fetched from company's backend services.</li>
-            <li>Added custom UI components (based as Angular Material components) to the resuable UI library of the project in order to use to each website.</li>
+        </div>
+
+        <div class="print-avoid-break mb-8 last:mb-0">
+          <h3 class="mb-1.5 text-[1.075rem] font-bold leading-[1.45] text-slate-800">Front-end Developer (4 Years)</h3>
+          <h3 class="mb-1.5 text-[1.075rem] font-medium leading-[1.45] text-slate-800">Ecoworld SA</h3>
+          <span class="my-1 inline-block text-[0.9rem] leading-normal text-slate-500">
+            11/2020 - 02/2025, Heraklion, Crete, Greece
+          </span>
+          <p class="my-2.5 text-[0.975rem] italic leading-[1.65] text-slate-700">
+            A company providing ferry booking, hotel and car rental services.
+          </p>
+          <ul class="my-2.5 list-disc pl-6">
+            <li class="print-avoid-break mb-2.5 pl-1 text-[0.975rem] leading-[1.65] text-[#212529] last:mb-0">
+              Development and maintance of the company's websites using a custom PHP system that follows the MVC principle. (4 years)
+            </li>
+            <li class="print-avoid-break mb-2.5 pl-1 text-[0.975rem] leading-[1.65] text-[#212529] last:mb-0">
+              Development of an administration system that is used by the company's booking department for company's daily stuﬀ work. Worked on sections of it.(Angular &amp; Angular Material) (9 months)
+              <ul class="my-2 list-[circle] pl-6">
+                <li class="print-avoid-break mb-2 pl-1 text-[0.975rem] leading-[1.65] text-[#212529] last:mb-0">
+                  Payments Section. A compoment that monitors and lists all the company's booking payments (including their statuses). A component that shows all the details of a selected payment.
+                </li>
+                <li class="print-avoid-break mb-2 pl-1 text-[0.975rem] leading-[1.65] text-[#212529] last:mb-0">
+                  Reviews Section. A component that collects and show all the clients' google and facebook reviews with features of also replying or even show / hide reviews from company's websites. Data used from company's custom backend API which also used google and facebook review APIs.
+                </li>
+              </ul>
+            </li>
+            <li class="print-avoid-break mb-2.5 pl-1 text-[0.975rem] leading-[1.65] text-[#212529] last:mb-0">
+              Development of a monorepo project that would migrate the older websites as angular apps that would use common libraries (UI components library - using Angular Material - services fetching data from company's microservices etc.) (6 months)
+              <ul class="my-2 list-[circle] pl-6">
+                <li class="print-avoid-break mb-2 pl-1 text-[0.975rem] leading-[1.65] text-[#212529] last:mb-0">
+                  Migration of an old PHP website to the monorepo system. Created webpages based on designs provided by the UI designer.(Webpages as angular components - Website being an angular project)
+                </li>
+                <li class="print-avoid-break mb-2 pl-1 text-[0.975rem] leading-[1.65] text-[#212529] last:mb-0">
+                  Created a resuable component (as a library) that concerns information about the customer support of the company. This includes a main menu UI and pages having a Q&amp;A accordion format as content. Data fetched from company's backend services.
+                </li>
+                <li class="print-avoid-break mb-2 pl-1 text-[0.975rem] leading-[1.65] text-[#212529] last:mb-0">
+                  Added custom UI components (based as Angular Material components) to the resuable UI library of the project in order to use to each website.
+                </li>
+              </ul>
+            </li>
+            <li class="print-avoid-break mb-2.5 pl-1 text-[0.975rem] leading-[1.65] text-[#212529] last:mb-0">
+              Development of newsletter mail templates using table layout approach. (HTML, CSS) (3 years)
+            </li>
           </ul>
-        </li>
-        <li>Development of newsletter mail templates using table layout approach. (HTML, CSS) (3 years)</li>
-      </ul>
+        </div>
+      </section>
     </div>
-    <div class="grid-block languages">
-      <h2><strong>LANGUAGES</strong></h2>
-      <ul>
-        <li><strong>Greek</strong> - Native</li>
-        <li><strong>English</strong> - Upper Intermediate (C1) - Professional Working Proﬁciency</li>
-      </ul>
-    </div>
-    <div class="grid-block certificates">
-      <h2><strong>CERTIFICATES</strong></h2>
-      <h3>Department of Electrical and Computer Engineering (ECE) - Bachelor's Degree (09/2010 - 06/2019)</h3>
-      <h3>Edexcel - London Tests of English Level 3 (05/2007) <br><i>UPPER INTERMEDIATE COMMUNICATION</i></h3>
-    </div>
-    <div class="grid-block interests">
-      <h2><strong>INTERESTS</strong></h2>
-      <mat-chip-set aria-label="Interest">
-        <mat-chip>Technology</mat-chip>
-        <mat-chip>Computer Science</mat-chip>
-        <mat-chip>Biking</mat-chip>
-        <mat-chip>Football</mat-chip>
-      </mat-chip-set>
+
+    <!-- Right Column -->
+    <div class="flex flex-col gap-10 print:block">
+      <!-- Work Experience Continued (SILVARE) -->
+      <section class="print:mb-6">
+        <div class="print-avoid-break">
+          <h3 class="mb-1.5 text-[1.075rem] font-bold leading-[1.45] text-slate-800">
+            Front-end Developer (1 Year - Currently Active)<br>Remote Work - Full Time
+          </h3>
+          <h3 class="mb-1.5 text-[1.075rem] font-medium leading-[1.45] text-slate-800">SILVARE</h3>
+          <span class="my-1 inline-block text-[0.9rem] leading-normal text-slate-500">
+            07/2025 - Present, Heraklion, Crete, Greece
+          </span>
+          <p class="my-2.5 text-[0.975rem] italic leading-[1.65] text-slate-700">
+            Collaborating with <strong>Accenture</strong> for National Bank of Greece projects.
+          </p>
+          <h4 class="my-3 text-[1rem] font-bold leading-[1.45] text-slate-700">Projects</h4>
+
+          <div class="print-avoid-break mb-5 last:mb-0">
+            <p class="my-2 text-[0.975rem] font-bold italic leading-[1.65] text-slate-700">
+              myNBG Platform - EVA Tool - Angular
+            </p>
+            <ul class="my-2.5 list-disc pl-6">
+              <li class="print-avoid-break mb-2.5 pl-1 text-[0.975rem] leading-[1.65] text-[#212529] last:mb-0">
+                A tool that allows users to calculate the EVA measure and apply scenarios to measure the bank's economic profit. Scenarios can be applied either to clients created by the user or existing real ones.
+              </li>
+              <li class="print-avoid-break mb-2.5 pl-1 text-[0.975rem] leading-[1.65] text-[#212529] last:mb-0">
+                App's development of views and their logic
+              </li>
+              <li class="print-avoid-break mb-2.5 pl-1 text-[0.975rem] leading-[1.65] text-[#212529] last:mb-0">
+                Views that show client's data in a readable format and charts about their EVA. (company, group, portfolio).
+              </li>
+              <li class="print-avoid-break mb-2.5 pl-1 text-[0.975rem] leading-[1.65] text-[#212529] last:mb-0">
+                Views that allow users to create and manage their own clients.
+              </li>
+              <li class="print-avoid-break mb-2.5 pl-1 text-[0.975rem] leading-[1.65] text-[#212529] last:mb-0">
+                Views that allow the user to apply and manage scenarios for a client in order to calculate the EVA.
+              </li>
+              <li class="print-avoid-break mb-2.5 pl-1 text-[0.975rem] leading-[1.65] text-[#212529] last:mb-0">
+                Views that show client's EVA calculation results with charts.
+              </li>
+            </ul>
+          </div>
+
+          <div class="print-avoid-break mb-5 last:mb-0">
+            <p class="my-2 text-[0.975rem] font-bold italic leading-[1.65] text-slate-700">
+              myNBG Platform - NBG Securities - React
+            </p>
+            <ul class="my-2.5 list-disc pl-6">
+              <li class="print-avoid-break mb-2.5 pl-1 text-[0.975rem] leading-[1.65] text-[#212529] last:mb-0">
+                A specialised client position view tool that shows a client's data and legal documents.
+              </li>
+              <li class="print-avoid-break mb-2.5 pl-1 text-[0.975rem] leading-[1.65] text-[#212529] last:mb-0">
+                App's development of views and their logic
+              </li>
+              <li class="print-avoid-break mb-2.5 pl-1 text-[0.975rem] leading-[1.65] text-[#212529] last:mb-0">
+                Single Page App - no routing
+              </li>
+            </ul>
+          </div>
+
+          <div class="print-avoid-break mb-5 last:mb-0">
+            <p class="my-2 text-[0.975rem] font-bold italic leading-[1.65] text-slate-700">
+              myNBG Platform - Branch Dashboard - React
+            </p>
+            <ul class="my-2.5 list-disc pl-6">
+              <li class="print-avoid-break mb-2.5 pl-1 text-[0.975rem] leading-[1.65] text-[#212529] last:mb-0">
+                A view tool showing chart data to branch managers of their branch
+              </li>
+              <li class="print-avoid-break mb-2.5 pl-1 text-[0.975rem] leading-[1.65] text-[#212529] last:mb-0">
+                Single Page App - no routing
+              </li>
+            </ul>
+          </div>
+
+          <div class="print-avoid-break mb-5 last:mb-0">
+            <p class="my-2 text-[0.975rem] font-bold italic leading-[1.65] text-slate-700">myNBG Platform</p>
+            <ul class="my-2.5 list-disc pl-6">
+              <li class="print-avoid-break mb-2.5 pl-1 text-[0.975rem] leading-[1.65] text-[#212529] last:mb-0">
+                General Front-end Maintenance of the platform the apps that hosts.
+              </li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- Skills -->
+      <section class="print-avoid-break print:mb-6">
+        <h2 class="mb-4 border-b border-slate-200 pb-2 text-[1.35rem] font-bold tracking-[0.04em] text-[#3f51b5]">
+          SKILLS
+        </h2>
+        <ul aria-label="Developer Skills" class="m-0 flex list-none flex-wrap gap-2 p-0">
+          <li class="rounded-full border border-slate-300 bg-slate-100 px-3.5 py-1 text-sm font-medium text-slate-800">Front-end Developer</li>
+          <li class="rounded-full border border-slate-300 bg-slate-100 px-3.5 py-1 text-sm font-medium text-slate-800">HTML</li>
+          <li class="rounded-full border border-slate-300 bg-slate-100 px-3.5 py-1 text-sm font-medium text-slate-800">CSS</li>
+          <li class="rounded-full border border-slate-300 bg-slate-100 px-3.5 py-1 text-sm font-medium text-slate-800">JavaScript</li>
+          <li class="rounded-full border border-slate-300 bg-slate-100 px-3.5 py-1 text-sm font-medium text-slate-800">Angular</li>
+          <li class="rounded-full border border-slate-300 bg-slate-100 px-3.5 py-1 text-sm font-medium text-slate-800">React</li>
+          <li class="rounded-full border border-slate-300 bg-slate-100 px-3.5 py-1 text-sm font-medium text-slate-800">PHP</li>
+          <li class="rounded-full border border-slate-300 bg-slate-100 px-3.5 py-1 text-sm font-medium text-slate-800">Android Development</li>
+          <li class="rounded-full border border-slate-300 bg-slate-100 px-3.5 py-1 text-sm font-medium text-slate-800">Java</li>
+        </ul>
+      </section>
+
+      <!-- Languages -->
+      <section class="print-avoid-break print:mb-6">
+        <h2 class="mb-4 border-b border-slate-200 pb-2 text-[1.35rem] font-bold tracking-[0.04em] text-[#3f51b5]">
+          LANGUAGES
+        </h2>
+        <ul class="my-2.5 list-disc pl-6">
+          <li class="print-avoid-break mb-2.5 pl-1 text-[0.975rem] leading-[1.65] text-[#212529] last:mb-0">
+            <strong>Greek</strong> - Native
+          </li>
+          <li class="print-avoid-break mb-2.5 pl-1 text-[0.975rem] leading-[1.65] text-[#212529] last:mb-0">
+            <strong>English</strong> - Upper Intermediate (C1) - Professional Working Proﬁciency
+          </li>
+        </ul>
+      </section>
+
+      <!-- Certificates -->
+      <section class="print-avoid-break print:mb-6">
+        <h2 class="mb-4 border-b border-slate-200 pb-2 text-[1.35rem] font-bold tracking-[0.04em] text-[#3f51b5]">
+          CERTIFICATES
+        </h2>
+        <h3 class="mb-3 text-[1.075rem] font-medium leading-[1.45] text-slate-800">
+          Department of Electrical and Computer Engineering (ECE) - Bachelor's Degree (09/2010 - 06/2019)
+        </h3>
+        <h3 class="text-[1.075rem] font-medium leading-[1.45] text-slate-800">
+          Edexcel - London Tests of English Level 3 (05/2007) <br><i>UPPER INTERMEDIATE COMMUNICATION</i>
+        </h3>
+      </section>
+
+      <!-- Interests -->
+      <section class="print-avoid-break">
+        <h2 class="mb-4 border-b border-slate-200 pb-2 text-[1.35rem] font-bold tracking-[0.04em] text-[#3f51b5]">
+          INTERESTS
+        </h2>
+        <ul aria-label="Interest" class="m-0 flex list-none flex-wrap gap-2 p-0">
+          <li class="rounded-full border border-slate-300 bg-slate-100 px-3.5 py-1 text-sm font-medium text-slate-800">Technology</li>
+          <li class="rounded-full border border-slate-300 bg-slate-100 px-3.5 py-1 text-sm font-medium text-slate-800">Computer Science</li>
+          <li class="rounded-full border border-slate-300 bg-slate-100 px-3.5 py-1 text-sm font-medium text-slate-800">Biking</li>
+          <li class="rounded-full border border-slate-300 bg-slate-100 px-3.5 py-1 text-sm font-medium text-slate-800">Football</li>
+          <li class="rounded-full border border-slate-300 bg-slate-100 px-3.5 py-1 text-sm font-medium text-slate-800">Gaming</li>
+          <li class="rounded-full border border-slate-300 bg-slate-100 px-3.5 py-1 text-sm font-medium text-slate-800">Music</li>
+        </ul>
+      </section>
     </div>
   </div>
 </div>
-<!-- <div class="btn-wrapper">
-  <button mat-raised-button color="primary" (click)="exportToPdf()">Export as PDF</button>
-</div> -->
